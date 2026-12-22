@@ -1,0 +1,9 @@
+.env
+*.log
+python/error.log
+php.exe
+composer.bat
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
